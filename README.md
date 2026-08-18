@@ -93,15 +93,6 @@ A production-style e-commerce backend built with Spring Boot.
 
 **Tech:** Java • Spring Boot • Spring Data JPA • Hibernate • MySQL/H2
 
----
-
-### 📈 Sales Forecasting Application
-
-A machine-learning application for predicting future sales.
-
-**Tech:** Python • Pandas • NumPy • Scikit-learn • FastAPI • Streamlit
-
----
 
 ## 📚 Currently Learning
 
@@ -133,14 +124,18 @@ Software Engineering
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VamshiSikshi&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=VamshiSikshi&show_icons=true&hide_border=true&count_private=true" alt="VamshiSikshi GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VamshiSikshi&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VamshiSikshi&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VamshiSikshi&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---

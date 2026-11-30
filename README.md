@@ -57,6 +57,17 @@ Hi! I'm **Shivam Sikarwar (`VamshiSikshi`)**, a Computer Science Engineering stu
 
 # 🚀 Featured Projects
 
+### 🛒 [NovaCart](https://github.com/VamshiSikshi/NovaCarT) — Full-Stack E-Commerce Platform
+Full-stack e-commerce web application engineered with **Java**, **Spring Boot**, **Spring Security**, **MySQL**, and **React**, containerized with **Docker** and deployed on **AWS EC2**.
+
+- **Key Highlights:**
+  - 🏗️ **Layered Backend & Security:** Clean separation across Controller, DTO, Service, Repository, and Exception layers with JWT/role-based access (`USER` / `ADMIN`), configurable CORS, and `/api/health` monitoring
+  - 🛍️ **Storefront & Admin Console:** Product and category browsing, cart, checkout, order and payment workflows, plus an admin dashboard for catalog, user, order, and revenue metrics
+  - 🐳 **Containerized Deployment:** Multi-container setup with **MySQL 8.4**, **Spring Boot**, and **React + Nginx** deployed on **AWS EC2** with integration and repository tests
+- **Tech Stack:** `Java` • `Spring Boot` • `Spring Security` • `Spring Data JPA` • `MySQL` • `React` • `Docker` • `Nginx` • `AWS EC2`
+
+---
+
 ### 💻 [Real-Time Collaborative IDE](https://github.com/VamshiSikshi/realtime-collab-editor) — Cloud Code Editor & Multi-Language Runner
 A multi-room, real-time collaborative cloud IDE featuring conflict-free CRDT editing, sandboxed code execution, and persistent Dockerized deployment on AWS EC2.
 
@@ -66,26 +77,6 @@ A multi-room, real-time collaborative cloud IDE featuring conflict-free CRDT edi
   - 🚀 **Multi-Language Execution Sandbox:** Executes **JavaScript**, **Python**, **Java**, and **C++** with custom `stdin`/`stdout` and a 10-second hard timeout
   - 💾 **Server-Side Persistence:** Debounced binary Yjs snapshot persistence (`/app/data/*.bin`) backed by Docker volumes on AWS EC2
 - **Tech Stack:** `React` • `Monaco Editor` • `Yjs` • `Socket.IO` • `Node.js` • `Express` • `Docker` • `AWS EC2`
-
----
-
-### 🧠 [CareerForge](https://github.com/VamshiSikshi) — AI Resume & Career Platform
-An AI-powered career preparation platform built to help students create ATS-optimized resumes and practice technical interviews.
-
-- **Key Highlights:**
-  - 📄 **Resume & ATS Engine:** Dynamic resume builder, ATS compatibility scoring, and job description keyword analyzer
-  - 🤖 **Interview & Skill Prep:** AI-driven mock interviews, adaptive skill quizzes, and personalized job recommendations
-- **Tech Stack:** `React` • `Node.js` • `Express` • `MongoDB` • `JWT` • `AI APIs`
-
----
-
-### 🛒 [NovaCart](https://github.com/VamshiSikshi) — E-Commerce Backend Architecture
-A modular Spring Boot e-commerce backend engineered using clean layered architecture and production API standards.
-
-- **Key Highlights:**
-  - 🏗️ **Layered Backend Design:** Clean separation across Controller, Service, Repository, and DTO layers with global exception handling and input validation
-  - 🗄️ **Relational Persistence:** Product and category management backed by Spring Data JPA, Hibernate, and MySQL
-- **Tech Stack:** `Java` • `Spring Boot` • `Spring Data JPA` • `Hibernate` • `MySQL`
 
 ---
 
